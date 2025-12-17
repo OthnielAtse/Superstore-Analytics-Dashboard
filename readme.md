@@ -26,6 +26,9 @@ Elle est composée de la table des faits qui est en relation avec la table de da
 ### Vue globale – Performance commerciale
 
 ![Vue globale](images/home_1.png)
+
+
+
 ![Vue globale avec filtre sous forme de pop up](images/home_2.png)
 
 Cette page fournit une vue d’ensemble des indicateurs clés :
